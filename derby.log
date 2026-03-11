@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Wed Mar 11 14:20:38 PDT 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-019c-dec5-ea6d-00000258f5e0 
+on database directory /Users/viraatchaudhary/Desktop/big_data/HW6/metastore_db with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@76ed5528 
+Loaded from file:/opt/homebrew/Cellar/apache-spark/4.1.1/libexec/jars/derby-10.16.1.1.jar
+java.vendor=Homebrew
+java.runtime.version=21.0.10
+user.dir=/Users/viraatchaudhary/Desktop/big_data/HW6
+os.name=Mac OS X
+os.arch=aarch64
+os.version=26.3.1
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
